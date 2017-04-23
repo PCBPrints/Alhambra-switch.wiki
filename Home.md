@@ -8,7 +8,7 @@
 
 **Placa periférica** para la tarjeta [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Es un **interruptor** que envía un **0** (gnd) o un **1** (vcc) según la posición en la que se encuentre. El PCB de la placa es **imprimible** con una impresora 3D, de manera que podemos tener todas las que queramos. Sólo hay que comprar los componentes y soldarlos
 
-Foto Alhambra-switch conectada a la Alhambra
+(Foto Alhambra-switch conectada a la Alhambra)
 
 La *Alhambra-switch* se enchufa a cualquiera de los **conectores macho de 3 pines** que tienen las 20 entradas/salidas de la [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 
