@@ -18,12 +18,14 @@ El PCB está diseñado con la herramienta libre [FreeCAD](https://www.freecadweb
 
 ## Esquema
 
-![]()
+![](https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-04.png)
 
 Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores macho de 3 pines de la Icezum Alhambra:
 * **S**: Señal. Pin de la FPGA
 * **V**: VCC. Alimentación de 5V
 * **G**: GND. Masa
+
+El switch conecta masa (G) con S cuando el interruptor está en posición 0, y la alimentación (VCC) con S cuando está en posición 1
 
 ## Listado de materiales
 
