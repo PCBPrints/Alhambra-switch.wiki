@@ -38,7 +38,7 @@ El switch conecta masa (G) con S cuando el interruptor está en posición 0, y l
 
 Para probar la Alhambra-switch, la conectamos al **pin D13** de la Icezum Alhambra
 
-![]()
+![](https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-05.jpg)
 
 Abrimos este [ejemplo de prueba](https://github.com/PCBPrints/Alhambra-button/raw/master/test/test1.ice) con el [Icestudio 0.3](https://github.com/FPGAwars/icestudio).  Es una prueba "hola mundo" en la que hay 4 leds encendidos, y cuando se deja pulsado el botón, cambia a los otros 4
 
