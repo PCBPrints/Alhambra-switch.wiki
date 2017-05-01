@@ -31,8 +31,7 @@ El switch conecta masa (G) con S cuando el interruptor está en posición 0, y l
 
 | Componente | Descripción |
 |------------|--------------|
-| [[|width=300px]] | **Resistencia de 2K**, 1/4W, pasante |
-| [[|width=300px]] | **Pulsador pequeño**, pasante
+| [[|width=300px]] | **Conmutador pequeño**, deslizante y pasante, de 2.54mm de paso
 | [[|width=300px]] | **Conector acodado de 3 pines**. Paso 2.54mm. Pasante
 
 TODO
