@@ -12,9 +12,9 @@
 
 La *Alhambra-switch* se enchufa a cualquiera de los **conectores macho de 3 pines** que tienen las 20 entradas/salidas de la [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 
-(Dibujo freecad con patillaje (SVG))
+![](https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-03.png)
 
-El PCB está diseñado con la herramienta libre [FreeCAD](), y las fuentes están disponibles para que se puedan realizar las modificaciones que se quieran
+El PCB está diseñado con la herramienta libre [FreeCAD](https://www.freecadweb.org/), y las fuentes están disponibles para que se puedan realizar las modificaciones que se quieran
 
 
 
