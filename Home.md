@@ -34,4 +34,18 @@ El switch conecta masa (G) con S cuando el interruptor está en posición 0, y l
 | [[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/slide-sw-spdt.png|width=300px]] | **Conmutador pequeño**, deslizante y pasante, de 2.54mm de paso
 | [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-component-02.png|width=300px]] | **Conector acodado de 3 pines**. Paso 2.54mm. Pasante
 
+## Probando el switch
+
+Para probar la Alhambra-switch, la conectamos al **pin D13** de la Icezum Alhambra
+
+![]()
+
+Abrimos este [ejemplo de prueba](https://github.com/PCBPrints/Alhambra-button/raw/master/test/test1.ice) con el [Icestudio 0.3](https://github.com/FPGAwars/icestudio).  Es una prueba "hola mundo" en la que hay 4 leds encendidos, y cuando se deja pulsado el botón, cambia a los otros 4
+
+![]()
+
+Lo sintetizamos y descargamos en la Icezum Alhambra. Cuando el switch está en la posición 0, estarán encendeidos los 4 leds pares. Al llevarlo a la posición 1, lo harán los 4 impares
+
+## Montaje de la Alhambra Button
+
 TODO
