@@ -46,6 +46,6 @@ Abrimos este [ejemplo de prueba](https://github.com/PCBPrints/Alhambra-button/ra
 
 Lo sintetizamos y descargamos en la Icezum Alhambra. Cuando el switch está en la posición 0, estarán encendeidos los 4 leds pares. Al llevarlo a la posición 1, lo harán los 4 impares
 
-## Montaje de la Alhambra Button
+## Montaje de la Alhambra Switch
 
 TODO
