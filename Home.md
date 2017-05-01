@@ -40,11 +40,11 @@ Para probar la Alhambra-switch, la conectamos al **pin D13** de la Icezum Alhamb
 
 ![](https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-05.jpg)
 
-Abrimos este [ejemplo de prueba](https://github.com/PCBPrints/Alhambra-button/raw/master/test/test1.ice) con el [Icestudio 0.3](https://github.com/FPGAwars/icestudio).  Es una prueba "hola mundo" en la que hay 4 leds encendidos, y cuando se deja pulsado el botón, cambia a los otros 4
+Abrimos este [ejemplo de prueba](https://github.com/PCBPrints/Alhambra-switch/raw/master/test/Alhambra-switch-test.ice) con el [Icestudio 0.3](https://github.com/FPGAwars/icestudio).  Es una prueba "hola mundo" en la que están los 4 leds impares encendidos. Cuando se desliza el switch se activan otros 4
 
-![]()
+![](https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-06.png)
 
-Lo sintetizamos y descargamos en la Icezum Alhambra. Cuando el switch está en la posición 0, estarán encendeidos los 4 leds pares. Al llevarlo a la posición 1, lo harán los 4 impares
+Lo sintetizamos y descargamos en la Icezum Alhambra
 
 ## Montaje de la Alhambra Switch
 
