@@ -48,4 +48,100 @@ Lo sintetizamos y descargamos en la Icezum Alhambra
 
 ## Montaje de la Alhambra Switch
 
+El montaje es similar al del [PCB Imprimible Hola Mundo](https://github.com/Obijuan/3D-parts/wiki/PCB-Led-hola-mundo#instrucciones-de-montaje), pero con otros componentes
+
+### Paso 1: Materiales necesarios
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-01.jpg|width=500px]]
+
+Conseguir todos los materiales necesarios:
+
+* PCB de la Alhambra-button, impreso en 3D
+* Una chincheta
+* Una resistencia de 2K y 1/4 Watios de potencia
+* Un pulsador pequeño
+* Un conector acodado de 3 pines, de 2.54mm de paso
+
+**Parámetros** usados en las pruebas de impresión de la placa:
+* **Altura de capa**: 0.2mm
+* **Velocidad**: 40mm/s (Al ser una pieza pequeña, mejor que vaya lento)
+* **Laminador**: Cura 2.4.0
+* **Impresora**: Prusa i3
+* **Tiempo total de impresión**: 10 minutos
+
+### Paso 2: Repasar los taladros con la chincheta
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-02.jpg|width=500px]]
+
+Si observamos la **placa** impresa por la **parte inferior**, vemos la **canaleta** pero **no los taladros**. Esto es porque hay una capa muy fina de plástico (0.2mm) necesaria para que la canaleta se imprima bien. Usaremos una **chincheta** para **repasar estos taladros**
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-03.jpg|width=500px]]
+
+Introducimos la **chicheta** por los **taladros de la parte superior** y presionamos ligeramente hasta que atraviese la capa de plástico y aparezca por la **parte inferior**
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-04.jpg|witdh=500px]]
+
+Repetimos la operación con los **9 taladros** que hay. Todos se deben ver desde la parte inferior
+
+### Paso 3: Insertar el conector de 3 pines
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-05.jpg|witdh=500px]]
+
+Meter el conector acodado de 3 pines. Los 3 pines asomarán por la parte inferior
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-06.jpg|width=500px]]
+
+Para que sea más fácil de conectarlo a la resistencia, y evitar que se salga, estañeamos las tres pines
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-07.jpg|width=500px]]
+
+### Paso 4: Insertar la resistencia de 2K
+
 TODO
+
+
+### Paso X: ¡Placa lista!
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-22.jpg|width=500px]]
+
+¡Ya tenemos la placa Lista para probar! Conectarla a la Icezum Alhambra. Seguir [las instrucciones para probarla](https://github.com/PCBPrints/Alhambra-button/wiki#probando-los-botones)
+
+## Descargas
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| []() | PCB. Fichero fuente en **FreeCAD**  |
+| []() | PCB. Fichero para imprimir. **STL** |
+| []() |  PCB. Fichero en **STEP** |
+| []() | Ejemplo de pruebas1 : Con el botón apretado se encienden los leds 0 a 3. Al soltarse se iluminan del 4 al 7 |
+
+## Fotos
+
+| [Album de fotos en Google]()   |           |
+|------------|----------|
+| [[|width=300px]]     | [[|width=300px]] | 
+| [[|width=300px]]     |  | 
+
+## Autor
+[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+## Licencia
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/attribution-share-alike-creative-commons-license.png)
+
+Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+## Enlaces
+* [Pieza en Youmagine]()
+* [Freecad](http://www.freecadweb.org/)
+* [PCB imprimible "hola mundo"](https://github.com/Obijuan/3D-parts/wiki/PCB-Led-hola-mundo)
+* [PCBprint Alhambra-led](https://github.com/FPGAwars/alhambra-led/wiki)
+* [PCBprint Alhambra-button](https://github.com/PCBPrints/Alhambra-button/wiki)
+* [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Icestudio](https://github.com/FPGAwars/icestudio)
+* [Scadboard](https://scadboard.wordpress.com/)
+
+## Noticias
+* **02/Mayo/2017**: Documentada la Alhambra-switch en la wiki
+
+
+
