@@ -16,6 +16,21 @@ La *Alhambra-switch* se enchufa a cualquiera de los **conectores macho de 3 pine
 
 El PCB está diseñado con la herramienta libre [FreeCAD](https://www.freecadweb.org/), y las fuentes están disponibles para que se puedan realizar las modificaciones que se quieran
 
+## Esquema
 
+![]()
+
+Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores macho de 3 pines de la Icezum Alhambra:
+* **S**: Señal. Pin de la FPGA
+* **V**: VCC. Alimentación de 5V
+* **G**: GND. Masa
+
+## Listado de materiales
+
+| Componente | Descripción |
+|------------|--------------|
+| [[|width=300px]] | **Resistencia de 2K**, 1/4W, pasante |
+| [[|width=300px]] | **Pulsador pequeño**, pasante
+| [[|width=300px]] | **Conector acodado de 3 pines**. Paso 2.54mm. Pasante
 
 TODO
