@@ -88,11 +88,11 @@ Repetimos la operación con los **6 taladros** que hay. Todos se deben ver desde
 
 Meter el conector acodado de 3 pines. Los 3 pines asomarán por la parte inferior
 
-[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-06.jpg|width=500px]]
+[[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-mouting-06.jpg|width=500px]]
 
-Para que sea más fácil de conectarlo a la resistencia, y evitar que se salga, estañeamos las tres pines
+Para que sea más fácil poner los cables, y evitar que se salga, estañeamos las tres pines
 
-[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-07.jpg|width=500px]]
+[[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-mouting-07.jpg|width=500px]]
 
 ### Paso 4: Insertar la resistencia de 2K
 
