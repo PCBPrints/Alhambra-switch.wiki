@@ -154,7 +154,7 @@ Por último soldamos la señal **V**. Es necesario usar un cable porque tiene qu
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://github.com/PCBPrints/Alhambra-button/wiki)
 * [Freecad](http://www.freecadweb.org/)
 * [PCB imprimible "hola mundo"](https://github.com/Obijuan/3D-parts/wiki/PCB-Led-hola-mundo)
 * [PCBprint Alhambra-led](https://github.com/FPGAwars/alhambra-led/wiki)
