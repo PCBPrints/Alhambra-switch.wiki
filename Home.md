@@ -140,7 +140,7 @@ Por último soldamos la señal **V**. Es necesario usar un cable porque tiene qu
 
 ## Fotos
 
-| [Album de fotos en Google]()   |           |
+| [Album de fotos en Google](https://goo.gl/photos/j1AjSFNDYqhZvCAN7)   |           |
 |------------|----------|
 | [[|width=300px]]     | [[|width=300px]] | 
 | [[|width=300px]]     |  | 
