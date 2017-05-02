@@ -133,10 +133,10 @@ Por último soldamos la señal **V**. Es necesario usar un cable porque tiene qu
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() | PCB. Fichero fuente en **FreeCAD**  |
-| []() | PCB. Fichero para imprimir. **STL** |
-| []() |  PCB. Fichero en **STEP** |
-| []() | Ejemplo de pruebas1 : Con el botón apretado se encienden los leds 0 a 3. Al soltarse se iluminan del 4 al 7 |
+| [Alhambra-switch.fcstd](https://github.com/PCBPrints/Alhambra-switch/raw/master/Alhambra-switch.fcstd) | PCB. Fichero fuente en **FreeCAD**  |
+| [Alhambra-switch.stl](https://github.com/PCBPrints/Alhambra-switch/raw/master/stl/Alhambra-switch.stl) | PCB. Fichero para imprimir. **STL** |
+| [Alhambra-switch.step](https://github.com/PCBPrints/Alhambra-switch/raw/master/step/Alhambra-switch.step) |  PCB. Fichero en **STEP** |
+| [Alhambra-switch-test.ice](https://github.com/PCBPrints/Alhambra-switch/raw/master/test/Alhambra-switch-test.ice) | Ejemplo de pruebas1 : Con el botón apretado se encienden los leds 0 a 3. Al soltarse se iluminan del 4 al 7 |
 
 ## Fotos
 
