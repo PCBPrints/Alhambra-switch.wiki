@@ -124,9 +124,10 @@ Por último soldamos la señal **V**. Es necesario usar un cable porque tiene qu
 
 ### Paso 7: ¡Placa lista!
 
+¡Ya tenemos la placa Lista para probar! Conectarla a la Icezum Alhambra. Seguir [las instrucciones para probarla](https://github.com/PCBPrints/Alhambra-switch/wiki#probando-el-switch)
+
 [[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-mouting-14.jpg|width=500px]]
 
-¡Ya tenemos la placa Lista para probar! Conectarla a la Icezum Alhambra. Seguir [las instrucciones para probarla](https://github.com/PCBPrints/Alhambra-switch/wiki#probando-el-switch)
 
 ## Descargas
 
