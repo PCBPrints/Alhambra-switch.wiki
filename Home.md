@@ -106,7 +106,7 @@ Para que sea más fácil poner los cables, y evitar que se salga, estañeamos la
 
 **Estañeamos las patas** para que sea más fácil soldar los cables en el siguiente paso, y para que el interruptor no se mueva
 
-[[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-mouting-08.jpg|width=500px]]
+[[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-mouting-10.jpg|width=500px]]
 
 ### Paso 6: Realizar las conexiones
 
