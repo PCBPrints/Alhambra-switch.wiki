@@ -84,7 +84,7 @@ Repetimos la operación con los **6 taladros** que hay. Todos se deben ver desde
 
 ### Paso 3: Insertar el conector de 3 pines
 
-[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-05.jpg|witdh=500px]]
+[[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-mouting-05.jpg|witdh=500px]]
 
 Meter el conector acodado de 3 pines. Los 3 pines asomarán por la parte inferior
 
