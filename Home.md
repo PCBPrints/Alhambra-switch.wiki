@@ -52,14 +52,13 @@ El montaje es similar al del [PCB Imprimible Hola Mundo](https://github.com/Obij
 
 ### Paso 1: Materiales necesarios
 
-[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-01.jpg|width=500px]]
+[[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-mouting-01.jpg|width=500px]]
 
 Conseguir todos los materiales necesarios:
 
-* PCB de la Alhambra-button, impreso en 3D
+* PCB de la Alhambra-switch, impreso en 3D
 * Una chincheta
-* Una resistencia de 2K y 1/4 Watios de potencia
-* Un pulsador pequeño
+* Un micro interruptor deslizante, de 2.54mm de paso y dos posiciones
 * Un conector acodado de 3 pines, de 2.54mm de paso
 
 **Parámetros** usados en las pruebas de impresión de la placa:
