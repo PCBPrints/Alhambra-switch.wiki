@@ -110,6 +110,17 @@ Para que sea más fácil poner los cables, y evitar que se salga, estañeamos la
 
 ### Paso 6: Realizar las conexiones
 
+Para hacer las conexiones podemos utilizar **cables finos** o **patas de resistencias cortadas**. Empezamos conectando la señal **S**, que se suelda a la pata central del interruptor
+
+[[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-mouting-11.jpg|width=500px]]
+
+Seguimos soldando la señal **G**, que une el otro extremo del conector con la pata delantera del interruptor
+
+[[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-mouting-12.jpg|width=500px]]
+
+Por último soldamos la señal **V**. Es necesario usar un cable porque tiene que pasar por encima del cable anterior, y de esta forma no se producen cortocircuitos
+
+[[[[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-mouting-13.jpg|width=500px]]|width=500px]]
 
 ### Paso 7: ¡Placa lista!
 
