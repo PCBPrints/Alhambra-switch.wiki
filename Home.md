@@ -94,16 +94,26 @@ Para que sea más fácil poner los cables, y evitar que se salga, estañeamos la
 
 [[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-mouting-07.jpg|width=500px]]
 
-### Paso 4: Insertar la resistencia de 2K
+### Paso 5: Insertar el interruptor
 
-TODO
+Colocamos el interruptor como se muestra en la foto
+
+[[|width=500px]]
+
+**Doblamos las patas inferiores** para que apunten como se indica en la foto. Usamos unos alicates de punta fina
+
+[[|width=500px]]
+
+**Estañeamos las patas** para que sea más fácil soldar los cables en el siguiente paso, y para que el interruptor no se mueva
+
+### Paso 6: Realizar las conexiones
 
 
-### Paso X: ¡Placa lista!
+### Paso 7: ¡Placa lista!
 
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-22.jpg|width=500px]]
 
-¡Ya tenemos la placa Lista para probar! Conectarla a la Icezum Alhambra. Seguir [las instrucciones para probarla](https://github.com/PCBPrints/Alhambra-button/wiki#probando-los-botones)
+¡Ya tenemos la placa Lista para probar! Conectarla a la Icezum Alhambra. Seguir [las instrucciones para probarla]()
 
 ## Descargas
 
