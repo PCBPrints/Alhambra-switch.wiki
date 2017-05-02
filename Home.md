@@ -74,13 +74,13 @@ Conseguir todos los materiales necesarios:
 
 Si observamos la **placa** impresa por la **parte inferior**, vemos la **canaleta** pero **no los taladros**. Esto es porque hay una capa muy fina de plástico (0.2mm) necesaria para que la canaleta se imprima bien. Usaremos una **chincheta** para **repasar estos taladros**
 
-[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-03.jpg|width=500px]]
+[[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-mouting-03.jpg|width=500px]]
 
 Introducimos la **chicheta** por los **taladros de la parte superior** y presionamos ligeramente hasta que atraviese la capa de plástico y aparezca por la **parte inferior**
 
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-04.jpg|witdh=500px]]
 
-Repetimos la operación con los **9 taladros** que hay. Todos se deben ver desde la parte inferior
+Repetimos la operación con los **6 taladros** que hay. Todos se deben ver desde la parte inferior
 
 ### Paso 3: Insertar el conector de 3 pines
 
