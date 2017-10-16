@@ -142,7 +142,7 @@ Por último soldamos la señal **V**. Es necesario usar un cable porque tiene qu
 
 | [Album de fotos en Google](https://goo.gl/photos/j1AjSFNDYqhZvCAN7)   |           |
 |------------|----------|
-| [[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-07.jpg|width=300px]]     | [[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-08.jpg|width=300px]] | 
+| [[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-07.jpg]]     | [[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/Alhambra-switch-08.jpg]] | 
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
