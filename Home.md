@@ -31,8 +31,8 @@ El switch conecta masa (G) con S cuando el interruptor está en posición 0, y l
 
 | Componente | Descripción |
 |------------|--------------|
-| [[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/slide-sw-spdt.png|width=300px]] | **Conmutador pequeño**, deslizante y pasante, de 2.54mm de paso
-| [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-component-02.png|width=300px]] | **Conector acodado de 3 pines**. Paso 2.54mm. Pasante
+| [[https://github.com/PCBPrints/Alhambra-switch/raw/master/wiki/slide-sw-spdt.png]] | **Conmutador pequeño**, deslizante y pasante, de 2.54mm de paso
+| [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-component-02.png]] | **Conector acodado de 3 pines**. Paso 2.54mm. Pasante
 
 ## Probando el switch
 
